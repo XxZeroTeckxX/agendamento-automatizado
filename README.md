@@ -36,8 +36,8 @@ Agenda.
 </picture>
 
 O calendário acima foi desenhado para esta página. Os eventos, horários, rotas e motivos são a saída real
-do planejador para 14 propostas fictícias, com nomes inventados de serviços, empresas, equipe, cidades e
-equipamentos.
+do planejador para 14 propostas fictícias. Serviços, empresas, equipe, locais e
+equipamentos são só exemplos.
 
 ## Como foi construído
 
